@@ -1,0 +1,1 @@
+[Usr] Valider une demande de badge
