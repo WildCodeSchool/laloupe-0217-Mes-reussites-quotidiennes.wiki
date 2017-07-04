@@ -1,1 +1,3 @@
-[Usr] Créer son compte
+Pour créer votre compte Safaro, rendez-vous sur la page /register. Entrez votre nom, prénom, adresse email (elle vous servira à vous connecter) ainsi qu'un mot de passe, pseudo GitHub (déterminant pour l'affichage de votre photo), date d'entrée en session et la ville dans laquelle vous ferez votre formation. 
+
+À la validation, vous serez redirigé vers la page de login depuis laquelle vous pourrez vous connecter.
