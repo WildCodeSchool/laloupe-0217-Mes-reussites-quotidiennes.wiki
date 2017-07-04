@@ -1,1 +1,1 @@
-[Usr] Réussites de la session
+Sur cette page, vous aurez accès à toutes les réussites des élèves de votre session. Il ne vous sera donc pas possible d'ajouter les vôtres (rendez-vous sur "Mes réussites" pour cela). Vous pourrez en revanche les liker grâce à 5 smileys différents, vous y êtes d'ailleurs vivement encouragé !
