@@ -1,1 +1,1 @@
-[Usr] Changer d'humeur
+Pour changer d'humeur, vous avez 2 possibilités : changez-la avant de vous connecter en choisissant l'un des smileys affichés sur la page de connexion. Si vous êtes déjà connecté, cliquez simplement sur l'un des smileys affichés dans le bloc de gauche.
