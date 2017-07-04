@@ -1,1 +1,3 @@
-[Usr] Mes réussites
+Sur la page "Mes réussites", vous pourrez ajouter quand bon vous semble vos récentes réussites. Seules les vôtres seront affichées. Chaque réussite est limitée à 200 caractères et sera associé à votre humeur. N'oubliez donc pas de la mettre à jour avant de poster votre réussite si nécessaire, en cliquant sur le smiley adéquat depuis le cadre de gauche. 
+
+Une fois votre réussite postée, si vous souhaitez la supprimer, rien de plus simple : cliquez sur le bouton "Supprimer" et validez.
