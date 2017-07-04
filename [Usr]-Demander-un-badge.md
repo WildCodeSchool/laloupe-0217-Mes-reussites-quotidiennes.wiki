@@ -1,1 +1,3 @@
-[Usr] Demander un badge
+Pour demander un badge suite à la réussite d'une quête ou l'obtention d'un prix lors d'un hackathon, connectez-vous puis cliquez sur l'un des badges affiché dans le bloc de gauche. Si vous ne le trouvez pas, cliquez sur "Voir plus". Vous aurez alors accès à la liste complète des badges disponibles. Cliquez sur un badge, puis validez votre demande. 
+
+Elle sera alors envoyée sur la page "Badger". Dès lors que 60% de votre promotion aura validé votre demande, le badge sera acquis et donc affiché sur votre page de profil. Astuce : vous pouvez voter pour vous-même, alors profitez-en ;)
