@@ -1,0 +1,1 @@
+Une de vos réussites ne vous convient plus ? Vous pouvez la supprimer ! Pour cela, connectez-vous, rendez-vous sur la page "Mes réussites" puis cliquez sur le bouton "Supprimer" sous la réussite de votre choix. Confirmez, la réussite sera alors supprimée.
