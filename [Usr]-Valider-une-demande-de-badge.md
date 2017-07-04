@@ -1,1 +1,3 @@
-[Usr] Valider une demande de badge
+Pour valider l'obtention d'un badge pour un élève de votre session, rendez-vous sur la page Badger. Vous aurez alors accès à toutes les demandes en cours non validées (elles le sont dès que 60% des élèves en confirment une). 
+
+Pour approuver l'obtention d'un badge, il vous suffit de cliquer sur le check vert à côté de chaque badge. Lorsque les 60% seront atteint, le badge disparaîtra. Si ce n'est pas le cas, il restera affiché et il vous sera impossible de voter une seconde fois.
