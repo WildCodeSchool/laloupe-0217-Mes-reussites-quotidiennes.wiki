@@ -49,4 +49,3 @@ npm run production
 npm run exportBadges (exporte les badges de la BDD vers badges.json)
 npm run importBadges (importe les badges du dossier badges.json vers la BDD)
 ```
-[![forthebadge](http://forthebadge.com/images/badges/built-with-love.svg)](http://forthebadge.com)
